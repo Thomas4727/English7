@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { pickQuestions, createSession, answerQuestion, finishSession, progress } from "../src/core/session.js";
+import { lastSeen } from "../src/core/analytics.js";
 import { createStore } from "../src/core/storage.js";
 import { createBank } from "../src/core/bank.js";
 
@@ -34,6 +35,29 @@ describe("pickQuestions", () => {
   });
   it("pool ít hơn số câu thì lấy hết", () => {
     expect(pickQuestions(qs.slice(0, 3), { count: 40, shuffle: true })).toHaveLength(3);
+  });
+  it("ưu tiên câu chưa làm bao giờ", () => {
+    const seen = new Map();
+    for (let i = 0; i < 8; i++) { seen.set("n" + i, 1000 + i); seen.set("j" + i, 1000 + i); }
+    const p = pickQuestions(qs, { count: 4, shuffle: true }, Math.random, seen);
+    expect(p.map((q) => q.id).sort()).toEqual(["j8", "j9", "n8", "n9"]);
+  });
+  it("hết câu mới thì lấy câu đã lâu không gặp", () => {
+    const seen = new Map(qs.map((q, i) => [q.id, 5000 - i])); // câu cuối danh sách là câu cũ nhất
+    const p = pickQuestions(qs, { count: 2, shuffle: false }, Math.random, seen);
+    expect(p.map((q) => q.id).sort()).toEqual(["j9", "n9"]);
+  });
+});
+
+describe("lastSeen", () => {
+  it("ghi lần gần nhất gặp mỗi câu, kể cả câu bỏ trống", () => {
+    const m = lastSeen([
+      { finishedAt: "2026-10-01T00:00:00Z", items: [{ qid: "a" }, { qid: "b" }] },
+      { finishedAt: "2026-10-05T00:00:00Z", items: [{ qid: "a" }] },
+    ]);
+    expect(m.get("a")).toBe(Date.parse("2026-10-05T00:00:00Z"));
+    expect(m.get("b")).toBe(Date.parse("2026-10-01T00:00:00Z"));
+    expect(m.has("c")).toBe(false);
   });
 });
 

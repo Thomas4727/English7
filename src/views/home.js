@@ -1,6 +1,6 @@
 // Màn hình chọn bài, kèm gợi ý "Nên ôn tiếp" và bài đang làm dở.
 import { esc, pct } from "../ui/dom.js";
-import { suggestTopic, topicStats, mistakeBook } from "../core/analytics.js";
+import { suggestTopic, topicStats, mistakeBook, lastSeen } from "../core/analytics.js";
 import { pickQuestions } from "../core/session.js";
 import { exerciseName } from "../ui/labels.js";
 import { startMistakePractice } from "./mistakes.js";
@@ -137,7 +137,7 @@ export function render(root, ctx) {
     if (!pool.length) return;
     if (ip && !confirm("Bạn đang làm dở một bài. Bắt đầu bài mới sẽ bỏ bài đó. Tiếp tục?")) return;
     ctx.startQuiz({
-      questions: pickQuestions(pool, { count, shuffle }),
+      questions: pickQuestions(pool, { count, shuffle }, Math.random, lastSeen(attempts)),
       exercise: exId,
       topics: sel,
       settings: { count, shuffle },
@@ -154,7 +154,7 @@ export function render(root, ctx) {
     if (act === "suggest") {
       if (ip && !confirm("Bạn đang làm dở một bài. Bắt đầu bài mới sẽ bỏ bài đó. Tiếp tục?")) return;
       ctx.startQuiz({
-        questions: pickQuestions(bank.topicPool(sug.topic), { count: 10, shuffle: true }),
+        questions: pickQuestions(bank.topicPool(sug.topic), { count: 10, shuffle: true }, Math.random, lastSeen(attempts)),
         exercise: "topic-review",
         topics: [sug.topic],
         settings: { count: 10, shuffle: true },

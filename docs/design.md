@@ -14,7 +14,8 @@ và ôn đúng chỗ sai. Web tĩnh, không đăng nhập, không server.
 - "Tổng hợp" của bài dạng từ không còn là chủ đề; 8 câu phần 5 cũ được gắn vào chủ đề thật. Menu có nút chọn tất cả.
 - Bài chia động từ trộn câu trắc nghiệm và câu điền.
 - Câu bỏ trống khi nộp: tính sai trong điểm, không vào sổ lỗi, không tính vào thống kê dài hạn.
-- Bài tìm lỗi sai lọc theo nhóm chủ đề (mỗi nhóm ≥ 15 câu); các dạng khác lọc theo chủ đề (mỗi chủ đề ≥ 15 câu).
+- Bài tìm lỗi sai lọc theo nhóm chủ đề (mỗi nhóm ≥ 30 câu); các dạng khác lọc theo chủ đề (mỗi chủ đề ≥ 30 câu).
+- Tạo bài ưu tiên câu chưa làm, rồi câu lâu không gặp (2026-11-26).
 - Trắc nghiệm và tìm lỗi: vị trí đáp án đúng chia đều A–D (lệch tối đa 1) trong mỗi nhóm lọc. Có test kiểm tra.
 
 ## Dữ liệu
@@ -48,5 +49,5 @@ Router dùng hash (`#/stats`, `#/history/<id>`) để chạy được trên GitH
 1. Khung dự án, `core/grading.js` + test.
 2. `core/analytics.js` + test; `core/storage.js`, `core/session.js`, `core/bank.js`.
 3. Formats `mc`, `fill`, `error`; các view; CSS lấy từ bản gốc.
-4. Ngân hàng câu hỏi (≈ 285 câu) + test kiểm tra dữ liệu.
+4. Ngân hàng câu hỏi (285 câu lúc đầu, 571 câu từ 2026-11-26) + test kiểm tra dữ liệu.
 5. Workflow GitHub Pages, README; build và thử trên khung điện thoại.

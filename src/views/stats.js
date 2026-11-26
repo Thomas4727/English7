@@ -1,6 +1,6 @@
 // Thống kê: tổng quan, tỷ lệ đúng theo chủ đề, điểm theo thời gian, các câu hay sai nhất.
 import { esc, pct, fmtDate, fmtDuration } from "../ui/dom.js";
-import { topicStats, scoreSeries, mostMissed, suggestTopic, totals } from "../core/analytics.js";
+import { topicStats, scoreSeries, mostMissed, suggestTopic, totals, lastSeen } from "../core/analytics.js";
 import { pickQuestions } from "../core/session.js";
 import { lineChart } from "../ui/chart.js";
 import { reviewCard } from "./review.js";
@@ -81,7 +81,7 @@ export function render(root, ctx) {
     if (store.inProgress && !confirm("Bạn đang làm dở một bài. Bắt đầu bài mới sẽ bỏ bài đó. Tiếp tục?")) return;
     if (act === "suggest") {
       ctx.startQuiz({
-        questions: pickQuestions(bank.topicPool(sug.topic), { count: 10, shuffle: true }),
+        questions: pickQuestions(bank.topicPool(sug.topic), { count: 10, shuffle: true }, Math.random, lastSeen(attempts)),
         exercise: "topic-review", topics: [sug.topic], settings: { count: 10, shuffle: true },
       });
     }

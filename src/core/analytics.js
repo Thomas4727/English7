@@ -99,6 +99,16 @@ export function suggestTopic(attempts, { minItems = 5 } = {}) {
   return { topic, ...s };
 }
 
+// Thời điểm gặp mỗi câu gần nhất (kể cả câu bỏ trống), dùng để ưu tiên câu mới khi tạo bài.
+export function lastSeen(attempts) {
+  const m = new Map();
+  for (const a of attempts) {
+    const t = Date.parse(a.finishedAt);
+    for (const it of a.items) if (!(m.get(it.qid) >= t)) m.set(it.qid, t);
+  }
+  return m;
+}
+
 export function totals(attempts) {
   let items = 0, correct = 0, seconds = 0;
   for (const a of attempts) {

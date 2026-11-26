@@ -6,7 +6,9 @@ không cần đăng nhập, không cần server. Ưu tiên dùng trên điện t
 **Có gì trong web**
 
 - 5 dạng bài: dạng từ (trắc nghiệm), dạng từ (điền từ), chia động từ theo thì, cấu trúc với động từ, tìm lỗi sai.
-- 285 câu hỏi, 12 chủ đề. Mỗi chủ đề có ít nhất 15 câu, mỗi câu có giải thích bằng tiếng Việt.
+- 571 câu hỏi, 12 chủ đề ngữ pháp, ngữ cảnh lấy theo từ vựng 12 Unit sách Tiếng Anh 7 Global Success.
+  Mỗi chủ đề có ít nhất 30 câu trong mỗi dạng bài, mỗi câu có giải thích bằng tiếng Việt.
+- Khi tạo bài, web ưu tiên câu học sinh chưa làm, rồi đến câu đã lâu không gặp, nên làm nhiều bài liền không bị lặp.
 - Biết đúng sai ngay sau mỗi câu. Có thanh tiến độ, bảng số câu và nút nộp bài.
 - Lưu mọi lần làm ngay trên máy. Có trang **Lịch sử**, **Thống kê** (tỷ lệ đúng theo chủ đề, điểm theo thời gian,
   câu hay sai nhất), **Sổ lỗi sai** (làm đúng 2 lần liên tiếp thì chuyển sang "đã nắm") và gợi ý **Nên ôn tiếp**.
@@ -128,7 +130,7 @@ giữa hai câu) rồi sửa nội dung.
 
 - Viết đúng 4 phần gạch chân trong `[[...]]`. Chúng thành A, B, C, D theo thứ tự.
 - `answer`: phần bị sai (đếm từ 0). `correction`: cách sửa đúng.
-- Bài tìm lỗi lọc theo nhóm (dạng từ, thì, cấu trúc động từ). Mỗi nhóm cần ít nhất 15 câu và đáp án chia đều A–D.
+- Bài tìm lỗi lọc theo nhóm (dạng từ, thì, cấu trúc động từ). Mỗi nhóm cần ít nhất 30 câu và đáp án chia đều A–D.
 
 ### Sau khi sửa file
 
@@ -136,7 +138,7 @@ giữa hai câu) rồi sửa nội dung.
 npm test
 ```
 
-Test kiểm tra: đủ trường, đúng kiểu, id không trùng, mỗi chủ đề có ít nhất 15 câu, đáp án chia đều A–D,
+Test kiểm tra: đủ trường, đúng kiểu, id không trùng, mỗi chủ đề có ít nhất 30 câu, đáp án chia đều A–D,
 và mọi đáp án trong file đều được bộ chấm chấp nhận. Nếu có lỗi, test sẽ in ra id của câu bị lỗi.
 
 ### Thêm chủ đề hoặc dạng bài mới

@@ -5,7 +5,7 @@ import { validateQuestion } from "../src/core/bank.js";
 import { gradeQuestion } from "../src/formats/index.js";
 
 const { catalog, questions } = bank;
-const MIN_PER_FILTER = 15;
+const MIN_PER_FILTER = 30;
 
 function countBy(list, key) {
   const m = {};

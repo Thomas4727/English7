@@ -38,7 +38,7 @@
     "format": "fill",
     "topic": "noun",
     "level": 2,
-    "prompt": "Thank you for your ___.",
+    "prompt": "We will never forget your ___ to our family.",
     "cue": "kind",
     "answers": ["kindness"],
     "explain": "Sau your cần danh từ: kindness (lòng tốt). Thêm -ness vào tính từ để tạo danh từ."
@@ -64,17 +64,6 @@
     "cue": "sing",
     "answers": ["singers"],
     "explain": "Sau many cần danh từ số nhiều chỉ người: singers (các ca sĩ). Nhớ thêm -s vì có many."
-  },
-  {
-    "id": "wff-noun-07",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "noun",
-    "level": 2,
-    "prompt": "Air ___ is a big problem in many cities.",
-    "cue": "pollute",
-    "answers": ["pollution"],
-    "explain": "Cụm danh từ air pollution (ô nhiễm không khí). Thêm -ion vào động từ pollute (bỏ e)."
   },
   {
     "id": "wff-noun-08",
@@ -165,17 +154,6 @@
     "explain": "Sau giới từ with cần danh từ: happiness (niềm vui). Đổi y thành i rồi thêm -ness."
   },
   {
-    "id": "wff-adj-01",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adj",
-    "level": 1,
-    "prompt": "Hoa is a very ___ girl.",
-    "cue": "beauty",
-    "answers": ["beautiful"],
-    "explain": "Trước danh từ girl cần tính từ: beautiful."
-  },
-  {
     "id": "wff-adj-02",
     "exercise": "word-form-fill",
     "format": "fill",
@@ -185,17 +163,6 @@
     "cue": "sun",
     "answers": ["sunny"],
     "explain": "Trước danh từ day cần tính từ: sunny (có nắng). Nhân đôi n rồi thêm -y."
-  },
-  {
-    "id": "wff-adj-03",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adj",
-    "level": 2,
-    "prompt": "This film is very ___. You should watch it.",
-    "cue": "interest",
-    "answers": ["interesting"],
-    "explain": "Bộ phim gây ra sự thú vị nên dùng -ing: interesting."
   },
   {
     "id": "wff-adj-04",
@@ -220,17 +187,6 @@
     "explain": "Sau be cần tính từ: careful (cẩn thận)."
   },
   {
-    "id": "wff-adj-06",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adj",
-    "level": 1,
-    "prompt": "Vegetables are ___ for you.",
-    "cue": "health",
-    "answers": ["healthy"],
-    "explain": "Sau are cần tính từ: healthy (tốt cho sức khỏe)."
-  },
-  {
     "id": "wff-adj-07",
     "exercise": "word-form-fill",
     "format": "fill",
@@ -240,39 +196,6 @@
     "cue": "danger",
     "answers": ["dangerous"],
     "explain": "Sau is cần tính từ: dangerous (nguy hiểm)."
-  },
-  {
-    "id": "wff-adj-08",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adj",
-    "level": 2,
-    "prompt": "I feel ___ because there is nothing to do.",
-    "cue": "bore",
-    "answers": ["bored"],
-    "explain": "Người cảm thấy chán dùng -ed: bored. Boring dùng cho việc gây chán."
-  },
-  {
-    "id": "wff-adj-09",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adj",
-    "level": 2,
-    "prompt": "The new computer game is really ___.",
-    "cue": "excite",
-    "answers": ["exciting"],
-    "explain": "Trò chơi gây ra sự hào hứng nên dùng -ing: exciting."
-  },
-  {
-    "id": "wff-adj-10",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adj",
-    "level": 2,
-    "prompt": "She was ___ because she lost her bag.",
-    "cue": "happy",
-    "answers": ["unhappy"],
-    "explain": "Mất túi thì buồn, cần tính từ nghĩa trái ngược: un + happy = unhappy."
   },
   {
     "id": "wff-adj-11",
@@ -308,17 +231,6 @@
     "explain": "Trước danh từ buildings cần tính từ: historic hoặc historical (có tính lịch sử)."
   },
   {
-    "id": "wff-adj-14",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adj",
-    "level": 2,
-    "prompt": "Don't eat too much fast food. It's ___.",
-    "cue": "health",
-    "answers": ["unhealthy"],
-    "explain": "Đồ ăn nhanh có hại nên dùng tính từ trái nghĩa: unhealthy."
-  },
-  {
     "id": "wff-adj-15",
     "exercise": "word-form-fill",
     "format": "fill",
@@ -328,17 +240,6 @@
     "cue": "fame",
     "answers": ["famous"],
     "explain": "Sau the most và trước places cần tính từ: famous (nổi tiếng)."
-  },
-  {
-    "id": "wff-adv-01",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adv",
-    "level": 1,
-    "prompt": "She sings very ___.",
-    "cue": "beauty",
-    "answers": ["beautifully"],
-    "explain": "Bổ nghĩa cho động từ sings cần trạng từ: beautiful + ly = beautifully."
   },
   {
     "id": "wff-adv-02",
@@ -352,61 +253,6 @@
     "explain": "Bổ nghĩa cho động từ finished cần trạng từ: quickly."
   },
   {
-    "id": "wff-adv-03",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adv",
-    "level": 1,
-    "prompt": "Please speak ___. The baby is sleeping.",
-    "cue": "quiet",
-    "answers": ["quietly"],
-    "explain": "Bổ nghĩa cho động từ speak cần trạng từ: quietly."
-  },
-  {
-    "id": "wff-adv-04",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adv",
-    "level": 2,
-    "prompt": "My mother cooks very ___.",
-    "cue": "good",
-    "answers": ["well"],
-    "explain": "Trạng từ của good là well, không phải goodly."
-  },
-  {
-    "id": "wff-adv-05",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adv",
-    "level": 2,
-    "prompt": "It rained ___ last night.",
-    "cue": "heavy",
-    "answers": ["heavily"],
-    "explain": "Bổ nghĩa cho rained cần trạng từ: đổi y thành i rồi thêm -ly: heavily."
-  },
-  {
-    "id": "wff-adv-06",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adv",
-    "level": 1,
-    "prompt": "He answered all the questions ___.",
-    "cue": "correct",
-    "answers": ["correctly"],
-    "explain": "Bổ nghĩa cho answered cần trạng từ: correctly."
-  },
-  {
-    "id": "wff-adv-07",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adv",
-    "level": 1,
-    "prompt": "My grandfather walks ___.",
-    "cue": "slow",
-    "answers": ["slowly"],
-    "explain": "Bổ nghĩa cho walks cần trạng từ: slowly."
-  },
-  {
     "id": "wff-adv-08",
     "exercise": "word-form-fill",
     "format": "fill",
@@ -418,39 +264,6 @@
     "explain": "Bổ nghĩa cho drive cần trạng từ: care → careful → carefully."
   },
   {
-    "id": "wff-adv-09",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adv",
-    "level": 2,
-    "prompt": "The children played ___ in the park.",
-    "cue": "happy",
-    "answers": ["happily"],
-    "explain": "Bổ nghĩa cho played cần trạng từ: đổi y thành i rồi thêm -ly: happily."
-  },
-  {
-    "id": "wff-adv-10",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adv",
-    "level": 3,
-    "prompt": "Tom studies very ___ for the exam.",
-    "cue": "hard",
-    "answers": ["hard"],
-    "explain": "Trạng từ của hard vẫn là hard. Hardly nghĩa là hầu như không."
-  },
-  {
-    "id": "wff-adv-11",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adv",
-    "level": 3,
-    "prompt": "Lan can swim very ___.",
-    "cue": "fast",
-    "answers": ["fast"],
-    "explain": "Trạng từ của fast vẫn là fast, không có fastly."
-  },
-  {
     "id": "wff-adv-12",
     "exercise": "word-form-fill",
     "format": "fill",
@@ -460,17 +273,6 @@
     "cue": "surprising",
     "answers": ["surprisingly"],
     "explain": "Đứng trước tính từ easy để chỉ mức độ cần trạng từ: surprisingly (bất ngờ là)."
-  },
-  {
-    "id": "wff-adv-13",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "adv",
-    "level": 1,
-    "prompt": "Our team played ___ and lost the match.",
-    "cue": "bad",
-    "answers": ["badly"],
-    "explain": "Bổ nghĩa cho played cần trạng từ: badly."
   },
   {
     "id": "wff-adv-14",
@@ -493,94 +295,6 @@
     "cue": "regular",
     "answers": ["regularly"],
     "explain": "Bổ nghĩa cho brush cần trạng từ: regularly (đều đặn)."
-  },
-  {
-    "id": "wff-verb-01",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "verb",
-    "level": 2,
-    "prompt": "You should ___ your parents.",
-    "cue": "obedient",
-    "answers": ["obey"],
-    "explain": "Sau should cần động từ nguyên mẫu: obey (vâng lời)."
-  },
-  {
-    "id": "wff-verb-02",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "verb",
-    "level": 1,
-    "prompt": "We must ___ the environment.",
-    "cue": "protection",
-    "answers": ["protect"],
-    "explain": "Sau must cần động từ nguyên mẫu: protect."
-  },
-  {
-    "id": "wff-verb-03",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "verb",
-    "level": 1,
-    "prompt": "Let's ___ our English together.",
-    "cue": "improvement",
-    "answers": ["improve"],
-    "explain": "Sau Let's cần động từ nguyên mẫu: improve."
-  },
-  {
-    "id": "wff-verb-04",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "verb",
-    "level": 3,
-    "prompt": "Exercise helps to ___ your body.",
-    "cue": "strong",
-    "answers": ["strengthen"],
-    "explain": "Sau to cần động từ: strengthen (làm cho khỏe). Strong là tính từ, strength là danh từ."
-  },
-  {
-    "id": "wff-verb-05",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "verb",
-    "level": 2,
-    "prompt": "Smoking can ___ your health.",
-    "cue": "harmful",
-    "answers": ["harm"],
-    "explain": "Sau can cần động từ nguyên mẫu: harm."
-  },
-  {
-    "id": "wff-verb-06",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "verb",
-    "level": 2,
-    "prompt": "Please ___ this form.",
-    "cue": "completion",
-    "answers": ["complete"],
-    "explain": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu: complete."
-  },
-  {
-    "id": "wff-verb-07",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "verb",
-    "level": 1,
-    "prompt": "I'd like to ___ you to my birthday party.",
-    "cue": "invitation",
-    "answers": ["invite"],
-    "explain": "Sau to cần động từ nguyên mẫu: invite (mời)."
-  },
-  {
-    "id": "wff-verb-08",
-    "exercise": "word-form-fill",
-    "format": "fill",
-    "topic": "verb",
-    "level": 1,
-    "prompt": "Can you ___ the meaning of this word?",
-    "cue": "explanation",
-    "answers": ["explain"],
-    "explain": "Sau can cần động từ nguyên mẫu: explain."
   },
   {
     "id": "wff-verb-09",
@@ -616,15 +330,708 @@
     "explain": "Sau don't cần động từ nguyên mẫu: disturb (làm phiền)."
   },
   {
+    "id": "wff-noun-16",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 3,
+    "prompt": "Collecting stamps teaches children ___.",
+    "cue": "responsible",
+    "answers": ["responsibility"],
+    "explain": "Sau teaches children cần danh từ: responsibility (tinh thần trách nhiệm)."
+  },
+  {
+    "id": "wff-noun-17",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 3,
+    "prompt": "Doing yoga gives me a feeling of ___.",
+    "cue": "relax",
+    "answers": ["relaxation"],
+    "explain": "Sau giới từ of cần danh từ: relaxation (sự thư giãn)."
+  },
+  {
+    "id": "wff-noun-18",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 2,
+    "prompt": "Vitamin C helps your body fight ___.",
+    "cue": "ill",
+    "answers": ["illness","illnesses"],
+    "explain": "Sau fight cần danh từ làm tân ngữ: illness (bệnh tật). Thêm -ness vào tính từ ill."
+  },
+  {
+    "id": "wff-noun-19",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 2,
+    "prompt": "Many ___ come to Hoi An every year.",
+    "cue": "visit",
+    "answers": ["visitors"],
+    "explain": "Sau many cần danh từ số nhiều chỉ người: visitors (du khách)."
+  },
+  {
+    "id": "wff-noun-20",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 2,
+    "prompt": "Our class made a ___ of two million dong to the flooded areas.",
+    "cue": "donate",
+    "answers": ["donation"],
+    "explain": "Sau a cần danh từ: donation (khoản quyên góp). Donate bỏ e rồi thêm -ion."
+  },
+  {
+    "id": "wff-noun-21",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 1,
+    "prompt": "He is a famous ___ of children's books.",
+    "cue": "write",
+    "answers": ["writer"],
+    "explain": "Sau a famous cần danh từ chỉ người: writer (nhà văn)."
+  },
+  {
+    "id": "wff-noun-22",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 2,
+    "prompt": "My sister wants to be a ___ when she grows up.",
+    "cue": "photograph",
+    "answers": ["photographer"],
+    "explain": "Sau a cần danh từ chỉ người làm nghề: photographer (nhiếp ảnh gia). Photograph là bức ảnh."
+  },
+  {
+    "id": "wff-noun-23",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 2,
+    "prompt": "There are many beautiful ___ in the art gallery.",
+    "cue": "paint",
+    "answers": ["paintings"],
+    "explain": "Sau many beautiful cần danh từ số nhiều: paintings (bức tranh)."
+  },
+  {
+    "id": "wff-noun-24",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 3,
+    "prompt": "The ___ of the meal took two hours.",
+    "cue": "prepare",
+    "answers": ["preparation"],
+    "explain": "Sau The cần danh từ: preparation (sự chuẩn bị)."
+  },
+  {
+    "id": "wff-noun-25",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 3,
+    "prompt": "My father is a very good ___. His dishes are delicious.",
+    "cue": "cook",
+    "answers": ["cook"],
+    "explain": "Cook vừa là động từ vừa là danh từ chỉ người nấu ăn. Cooker là cái nồi/bếp, không phải người."
+  },
+  {
+    "id": "wff-noun-26",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 2,
+    "prompt": "The school bought a lot of new sports ___.",
+    "cue": "equip",
+    "answers": ["equipment"],
+    "explain": "Sau sports cần danh từ: equipment (thiết bị). Equipment không có dạng số nhiều."
+  },
+  {
+    "id": "wff-noun-27",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 3,
+    "prompt": "We are proud of our team's ___ in the city sports competition.",
+    "cue": "succeed",
+    "answers": ["success"],
+    "explain": "Sau tính từ sở hữu team's cần danh từ: success (thành công)."
+  },
+  {
+    "id": "wff-noun-28",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 1,
+    "prompt": "The bus ___ stopped at the zebra crossing.",
+    "cue": "drive",
+    "answers": ["driver"],
+    "explain": "Sau The bus cần danh từ chỉ người: bus driver (tài xế xe buýt)."
+  },
+  {
+    "id": "wff-noun-29",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 3,
+    "prompt": "All ___ in a car must wear seat belts.",
+    "cue": "pass",
+    "answers": ["passengers"],
+    "explain": "Sau All cần danh từ số nhiều chỉ người: passengers (hành khách)."
+  },
+  {
+    "id": "wff-noun-30",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 2,
+    "prompt": "The ___ of the film was very moving.",
+    "cue": "end",
+    "answers": ["ending"],
+    "explain": "Sau The cần danh từ: ending (đoạn kết)."
+  },
+  {
+    "id": "wff-noun-31",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "noun",
+    "level": 3,
+    "prompt": "Everybody felt great ___ when the festival was cancelled.",
+    "cue": "disappoint",
+    "answers": ["disappointment"],
+    "explain": "Sau great cần danh từ: disappointment (sự thất vọng)."
+  },
+  {
+    "id": "wff-adj-16",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "Making models is a very ___ hobby.",
+    "cue": "create",
+    "answers": ["creative"],
+    "explain": "Đứng trước danh từ hobby cần tính từ: creative (sáng tạo)."
+  },
+  {
+    "id": "wff-adj-17",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "This old stamp is very ___. It costs a lot of money.",
+    "cue": "value",
+    "answers": ["valuable"],
+    "explain": "Sau is very cần tính từ: valuable (có giá trị)."
+  },
+  {
+    "id": "wff-adj-18",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "Jogging is very ___ among old people in my town.",
+    "cue": "popularity",
+    "answers": ["popular"],
+    "explain": "Sau is very cần tính từ: popular (phổ biến). Popularity là danh từ."
+  },
+  {
+    "id": "wff-adj-19",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 3,
+    "prompt": "Fried food is often very ___.",
+    "cue": "fat",
+    "answers": ["fatty"],
+    "explain": "Sau is very cần tính từ: fatty (nhiều mỡ). Gấp đôi t rồi thêm -y."
+  },
+  {
+    "id": "wff-adj-20",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 3,
+    "prompt": "Milk is a ___ drink for children.",
+    "cue": "nutrition",
+    "answers": ["nutritious"],
+    "explain": "Đứng trước danh từ drink cần tính từ: nutritious (bổ dưỡng)."
+  },
+  {
+    "id": "wff-adj-21",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 1,
+    "prompt": "The volunteers were very ___ to help the homeless.",
+    "cue": "happiness",
+    "answers": ["happy"],
+    "explain": "Sau were very cần tính từ: happy. Happiness là danh từ."
+  },
+  {
+    "id": "wff-adj-22",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "Ha Giang is a ___ province in the north of Viet Nam.",
+    "cue": "mountain",
+    "answers": ["mountainous"],
+    "explain": "Đứng trước danh từ province cần tính từ: mountainous (nhiều núi)."
+  },
+  {
+    "id": "wff-adj-23",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "We gave food and warm clothes to ___ people.",
+    "cue": "home",
+    "answers": ["homeless"],
+    "explain": "Đứng trước danh từ people cần tính từ: homeless (vô gia cư). Đuôi -less nghĩa là không có."
+  },
+  {
+    "id": "wff-adj-24",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "The concert was ___. Many people left early.",
+    "cue": "bore",
+    "answers": ["boring"],
+    "explain": "Buổi hòa nhạc gây chán nên dùng -ing: boring."
+  },
+  {
+    "id": "wff-adj-25",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "My brother is very ___. He can play four instruments.",
+    "cue": "music",
+    "answers": ["musical"],
+    "explain": "Sau is very cần tính từ: musical (có năng khiếu âm nhạc)."
+  },
+  {
+    "id": "wff-adj-26",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 3,
+    "prompt": "This painting is really ___. It won the first prize.",
+    "cue": "impress",
+    "answers": ["impressive"],
+    "explain": "Bức tranh gây ấn tượng nên dùng tính từ: impressive (ấn tượng)."
+  },
+  {
+    "id": "wff-adj-27",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "Hoi An is an ___ place for tourists.",
+    "cue": "attract",
+    "answers": ["attractive"],
+    "explain": "Đứng trước danh từ place cần tính từ: attractive (hấp dẫn)."
+  },
+  {
+    "id": "wff-adj-28",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "The spring rolls at this restaurant are very ___.",
+    "cue": "taste",
+    "answers": ["tasty"],
+    "explain": "Sau are very cần tính từ: tasty (ngon). Bỏ e rồi thêm -y."
+  },
+  {
+    "id": "wff-adj-29",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 3,
+    "prompt": "We had a ___ dinner at my grandmother's house.",
+    "cue": "delight",
+    "answers": ["delightful"],
+    "explain": "Đứng trước danh từ dinner cần tính từ: delightful (thú vị, dễ chịu)."
+  },
+  {
+    "id": "wff-adj-30",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 3,
+    "prompt": "Our new school library is ___ and modern.",
+    "cue": "space",
+    "answers": ["spacious"],
+    "explain": "Nối với tính từ modern bằng and nên cần tính từ: spacious (rộng rãi)."
+  },
+  {
+    "id": "wff-adj-31",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "Students at gifted schools are very ___.",
+    "cue": "talent",
+    "answers": ["talented"],
+    "explain": "Sau are very cần tính từ: talented (tài năng)."
+  },
+  {
+    "id": "wff-adj-32",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "It's ___ to ride a motorbike without a helmet.",
+    "cue": "safe",
+    "answers": ["unsafe"],
+    "explain": "Đi xe máy không đội mũ là không an toàn: un + safe = unsafe."
+  },
+  {
+    "id": "wff-adj-33",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "The road to my village is very ___.",
+    "cue": "bump",
+    "answers": ["bumpy"],
+    "explain": "Sau is very cần tính từ: bumpy (gập ghềnh)."
+  },
+  {
+    "id": "wff-adj-34",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 3,
+    "prompt": "This film is too ___ for young children.",
+    "cue": "violence",
+    "answers": ["violent"],
+    "explain": "Sau too cần tính từ: violent (bạo lực). Violence là danh từ."
+  },
+  {
+    "id": "wff-adj-35",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 3,
+    "prompt": "The documentary was so ___ that I cried.",
+    "cue": "move",
+    "answers": ["moving"],
+    "explain": "Bộ phim gây xúc động nên dùng -ing: moving (cảm động)."
+  },
+  {
+    "id": "wff-adj-36",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 3,
+    "prompt": "Bikes are environmentally ___.",
+    "cue": "friend",
+    "answers": ["friendly"],
+    "explain": "Cụm environmentally friendly (thân thiện với môi trường). Friendly là tính từ dù tận cùng -ly."
+  },
+  {
+    "id": "wff-adj-37",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adj",
+    "level": 2,
+    "prompt": "Wind and sunlight are ___ sources of energy.",
+    "cue": "nature",
+    "answers": ["natural"],
+    "explain": "Đứng trước danh từ sources cần tính từ: natural (tự nhiên)."
+  },
+  {
+    "id": "wff-adv-16",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 1,
+    "prompt": "The children laughed ___ at the clown.",
+    "cue": "loud",
+    "answers": ["loudly"],
+    "explain": "Bổ nghĩa cho động từ laughed cần trạng từ: loudly (to)."
+  },
+  {
+    "id": "wff-adv-17",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "The old woman smiled ___ at us.",
+    "cue": "kind",
+    "answers": ["kindly"],
+    "explain": "Bổ nghĩa cho động từ smiled cần trạng từ: kindly (thân thiện)."
+  },
+  {
+    "id": "wff-adv-18",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "The villagers welcomed us ___.",
+    "cue": "warm",
+    "answers": ["warmly"],
+    "explain": "Bổ nghĩa cho động từ welcomed cần trạng từ: warmly (nồng nhiệt)."
+  },
+  {
+    "id": "wff-adv-19",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "The sun is shining ___ today.",
+    "cue": "bright",
+    "answers": ["brightly"],
+    "explain": "Bổ nghĩa cho động từ shining cần trạng từ: brightly (rực rỡ)."
+  },
+  {
+    "id": "wff-adv-20",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 3,
+    "prompt": "Please hold the baby ___.",
+    "cue": "gentle",
+    "answers": ["gently"],
+    "explain": "Bổ nghĩa cho động từ hold cần trạng từ. Tính từ tận cùng -le thì đổi e thành y: gently."
+  },
+  {
+    "id": "wff-adv-21",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "You can travel ___ by bus in this city.",
+    "cue": "cheap",
+    "answers": ["cheaply"],
+    "explain": "Bổ nghĩa cho động từ travel cần trạng từ: cheaply (rẻ)."
+  },
+  {
+    "id": "wff-adv-22",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "The students talked ___ about their community service project.",
+    "cue": "proud",
+    "answers": ["proudly"],
+    "explain": "Bổ nghĩa cho động từ talked cần trạng từ: proudly (tự hào)."
+  },
+  {
+    "id": "wff-adv-23",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "The film ended ___. The main character died.",
+    "cue": "sad",
+    "answers": ["sadly"],
+    "explain": "Bổ nghĩa cho động từ ended cần trạng từ: sadly (buồn)."
+  },
+  {
+    "id": "wff-adv-24",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 3,
+    "prompt": "___, nobody was hurt in the accident.",
+    "cue": "luck",
+    "answers": ["Luckily"],
+    "explain": "Trạng từ đứng đầu câu bổ nghĩa cho cả câu: Luckily (may mắn là). Luck → lucky → luckily."
+  },
+  {
+    "id": "wff-adv-25",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 3,
+    "prompt": "The students are talking ___ in the classroom.",
+    "cue": "noise",
+    "answers": ["noisily"],
+    "explain": "Bổ nghĩa cho động từ talking cần trạng từ: noise → noisy → noisily (ồn ào)."
+  },
+  {
+    "id": "wff-adv-26",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "Lan can speak English ___.",
+    "cue": "fluent",
+    "answers": ["fluently"],
+    "explain": "Bổ nghĩa cho động từ speak cần trạng từ: fluently (trôi chảy)."
+  },
+  {
+    "id": "wff-adv-27",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "He waited ___ for his exam results.",
+    "cue": "nervous",
+    "answers": ["nervously"],
+    "explain": "Bổ nghĩa cho động từ waited cần trạng từ: nervously (hồi hộp)."
+  },
+  {
+    "id": "wff-adv-28",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 3,
+    "prompt": "The cat lay ___ in the sun all afternoon.",
+    "cue": "lazy",
+    "answers": ["lazily"],
+    "explain": "Bổ nghĩa cho động từ lay cần trạng từ: đổi y thành i rồi thêm -ly: lazily."
+  },
+  {
+    "id": "wff-adv-29",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 3,
+    "prompt": "My grandparents live ___ in the countryside.",
+    "cue": "peace",
+    "answers": ["peacefully"],
+    "explain": "Bổ nghĩa cho động từ live cần trạng từ: peace → peaceful → peacefully (yên bình)."
+  },
+  {
+    "id": "wff-adv-30",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "The boy answered the riddle ___.",
+    "cue": "clever",
+    "answers": ["cleverly"],
+    "explain": "Bổ nghĩa cho động từ answered cần trạng từ: cleverly (thông minh)."
+  },
+  {
+    "id": "wff-adv-31",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "He did his homework ___, so he made many mistakes.",
+    "cue": "care",
+    "answers": ["carelessly"],
+    "explain": "Làm sai nhiều vì cẩu thả: care → careless → carelessly."
+  },
+  {
+    "id": "wff-adv-32",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "Children should take part ___ in school activities.",
+    "cue": "active",
+    "answers": ["actively"],
+    "explain": "Bổ nghĩa cho động từ take part cần trạng từ: actively (tích cực)."
+  },
+  {
+    "id": "wff-adv-33",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 3,
+    "prompt": "Our art teacher teaches us to think ___.",
+    "cue": "create",
+    "answers": ["creatively"],
+    "explain": "Bổ nghĩa cho động từ think cần trạng từ: create → creative → creatively."
+  },
+  {
+    "id": "wff-adv-34",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 3,
+    "prompt": "English is ___ spoken around the world.",
+    "cue": "wide",
+    "answers": ["widely"],
+    "explain": "Đứng trước động từ spoken cần trạng từ: widely (rộng rãi)."
+  },
+  {
+    "id": "wff-adv-35",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "The weather was ___ hot last summer.",
+    "cue": "extreme",
+    "answers": ["extremely"],
+    "explain": "Đứng trước tính từ hot để chỉ mức độ cần trạng từ: extremely (cực kỳ)."
+  },
+  {
+    "id": "wff-adv-36",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "I ___ forgot about my homework.",
+    "cue": "complete",
+    "answers": ["completely"],
+    "explain": "Bổ nghĩa cho động từ forgot cần trạng từ: completely (hoàn toàn)."
+  },
+  {
+    "id": "wff-adv-37",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "People celebrate New Year ___ in different countries.",
+    "cue": "different",
+    "answers": ["differently"],
+    "explain": "Bổ nghĩa cho động từ celebrate cần trạng từ: differently (khác nhau)."
+  },
+  {
+    "id": "wff-adv-38",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "He was ___ ill, so he had to go to hospital.",
+    "cue": "serious",
+    "answers": ["seriously"],
+    "explain": "Đứng trước tính từ ill cần trạng từ: seriously (nghiêm trọng)."
+  },
+  {
+    "id": "wff-adv-39",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "You should spend your pocket money ___.",
+    "cue": "wise",
+    "answers": ["wisely"],
+    "explain": "Bổ nghĩa cho động từ spend cần trạng từ: wisely (khôn ngoan)."
+  },
+  {
+    "id": "wff-adv-40",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "adv",
+    "level": 2,
+    "prompt": "Please answer the questions ___.",
+    "cue": "honest",
+    "answers": ["honestly"],
+    "explain": "Bổ nghĩa cho động từ answer cần trạng từ: honestly (trung thực)."
+  },
+  {
     "id": "wff-verb-12",
     "exercise": "word-form-fill",
     "format": "fill",
     "topic": "verb",
     "level": 1,
-    "prompt": "Plants need sunlight to ___.",
-    "cue": "growth",
-    "answers": ["grow"],
-    "explain": "Sau to cần động từ nguyên mẫu: grow."
+    "prompt": "My brother likes to ___ old coins.",
+    "cue": "collection",
+    "answers": ["collect"],
+    "explain": "Sau to cần động từ nguyên mẫu: collect (sưu tầm). Collection là danh từ."
   },
   {
     "id": "wff-verb-13",
@@ -632,21 +1039,21 @@
     "format": "fill",
     "topic": "verb",
     "level": 2,
-    "prompt": "Let's ___ the classroom for Teachers' Day.",
-    "cue": "decoration",
-    "answers": ["decorate"],
-    "explain": "Sau Let's cần động từ nguyên mẫu: decorate."
+    "prompt": "Our class will ___ a short play at the festival.",
+    "cue": "performance",
+    "answers": ["perform"],
+    "explain": "Sau will cần động từ nguyên mẫu: perform (biểu diễn)."
   },
   {
     "id": "wff-verb-14",
     "exercise": "word-form-fill",
     "format": "fill",
     "topic": "verb",
-    "level": 3,
-    "prompt": "Trees can ___ the air.",
-    "cue": "pure",
-    "answers": ["purify"],
-    "explain": "Sau can cần động từ: purify (làm sạch). Đuôi -ify tạo động từ."
+    "level": 2,
+    "prompt": "I ___ with you. It's a great idea.",
+    "cue": "agreement",
+    "answers": ["agree"],
+    "explain": "Sau chủ ngữ I cần động từ chính: agree (đồng ý)."
   },
   {
     "id": "wff-verb-15",
@@ -654,9 +1061,273 @@
     "format": "fill",
     "topic": "verb",
     "level": 2,
-    "prompt": "You can ___ any book you like.",
-    "cue": "choice",
-    "answers": ["choose"],
-    "explain": "Sau can cần động từ nguyên mẫu: choose (chọn)."
+    "prompt": "I hope you ___ the party tonight.",
+    "cue": "enjoyable",
+    "answers": ["enjoy"],
+    "explain": "Sau chủ ngữ you cần động từ chính: enjoy (thích, tận hưởng)."
+  },
+  {
+    "id": "wff-verb-16",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "I can't ___ it! We won the match!",
+    "cue": "belief",
+    "answers": ["believe"],
+    "explain": "Sau can't cần động từ nguyên mẫu: believe (tin). Belief là danh từ."
+  },
+  {
+    "id": "wff-verb-17",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 3,
+    "prompt": "If you work hard, you will ___.",
+    "cue": "success",
+    "answers": ["succeed"],
+    "explain": "Sau will cần động từ nguyên mẫu: succeed (thành công). Success là danh từ."
+  },
+  {
+    "id": "wff-verb-18",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 3,
+    "prompt": "This story is too long. Can you ___ it?",
+    "cue": "short",
+    "answers": ["shorten"],
+    "explain": "Sau can cần động từ: shorten (rút ngắn). Thêm -en vào tính từ short."
+  },
+  {
+    "id": "wff-verb-19",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 3,
+    "prompt": "I need to ___ my pencil before the test.",
+    "cue": "sharp",
+    "answers": ["sharpen"],
+    "explain": "Sau to cần động từ: sharpen (gọt nhọn). Thêm -en vào tính từ sharp."
+  },
+  {
+    "id": "wff-verb-20",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 3,
+    "prompt": "The city wants to ___ its old buses.",
+    "cue": "modern",
+    "answers": ["modernize","modernise"],
+    "explain": "Sau to cần động từ: modernize (hiện đại hóa). Đuôi -ize tạo động từ."
+  },
+  {
+    "id": "wff-verb-21",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 3,
+    "prompt": "I didn't ___ it was so late.",
+    "cue": "real",
+    "answers": ["realize","realise"],
+    "explain": "Sau didn't cần động từ nguyên mẫu: realize (nhận ra)."
+  },
+  {
+    "id": "wff-verb-22",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 3,
+    "prompt": "You should ___ ten new words every day.",
+    "cue": "memory",
+    "answers": ["memorize","memorise"],
+    "explain": "Sau should cần động từ nguyên mẫu: memorize (học thuộc)."
+  },
+  {
+    "id": "wff-verb-23",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "Our class will ___ a trip to the zoo.",
+    "cue": "organization",
+    "answers": ["organize","organise"],
+    "explain": "Sau will cần động từ nguyên mẫu: organize (tổ chức)."
+  },
+  {
+    "id": "wff-verb-24",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 3,
+    "prompt": "The doctor ___ me to eat more vegetables yesterday.",
+    "cue": "advice",
+    "answers": ["advised"],
+    "explain": "Câu ở quá khứ (yesterday) nên cần động từ quá khứ: advise → advised. Advice là danh từ."
+  },
+  {
+    "id": "wff-verb-25",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "You should ___ speaking English every day.",
+    "cue": "practice",
+    "answers": ["practise","practice"],
+    "explain": "Sau should cần động từ nguyên mẫu: practise (Anh-Anh) hoặc practice (Anh-Mỹ)."
+  },
+  {
+    "id": "wff-verb-26",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "Can you ___ your favourite festival?",
+    "cue": "description",
+    "answers": ["describe"],
+    "explain": "Sau can cần động từ nguyên mẫu: describe (miêu tả)."
+  },
+  {
+    "id": "wff-verb-27",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 3,
+    "prompt": "Scientists ___ that robots will do most housework in the future.",
+    "cue": "prediction",
+    "answers": ["predict"],
+    "explain": "Sau chủ ngữ Scientists cần động từ chính ở hiện tại: predict (dự đoán)."
+  },
+  {
+    "id": "wff-verb-28",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "___ you are flying in a hyperloop!",
+    "cue": "imagination",
+    "answers": ["Imagine"],
+    "explain": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu: Imagine (hãy tưởng tượng)."
+  },
+  {
+    "id": "wff-verb-29",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "Let's ___ the plan for our class trip.",
+    "cue": "discussion",
+    "answers": ["discuss"],
+    "explain": "Sau Let's cần động từ nguyên mẫu: discuss (thảo luận)."
+  },
+  {
+    "id": "wff-verb-30",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "Can you ___ a good film for me?",
+    "cue": "suggestion",
+    "answers": ["suggest"],
+    "explain": "Sau can cần động từ nguyên mẫu: suggest (gợi ý)."
+  },
+  {
+    "id": "wff-verb-31",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "Beautiful beaches ___ many tourists to Nha Trang.",
+    "cue": "attraction",
+    "answers": ["attract"],
+    "explain": "Sau chủ ngữ số nhiều cần động từ chính: attract (thu hút)."
+  },
+  {
+    "id": "wff-verb-32",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "The new bridge will ___ the two villages.",
+    "cue": "connection",
+    "answers": ["connect"],
+    "explain": "Sau will cần động từ nguyên mẫu: connect (nối)."
+  },
+  {
+    "id": "wff-verb-33",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 3,
+    "prompt": "The clowns will ___ the children at the party.",
+    "cue": "entertainment",
+    "answers": ["entertain"],
+    "explain": "Sau will cần động từ nguyên mẫu: entertain (mua vui)."
+  },
+  {
+    "id": "wff-verb-34",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "We should ___ plastic bottles.",
+    "cue": "recycling",
+    "answers": ["recycle"],
+    "explain": "Sau should cần động từ nguyên mẫu: recycle (tái chế)."
+  },
+  {
+    "id": "wff-verb-35",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 3,
+    "prompt": "The charity ___ food for homeless people every week.",
+    "cue": "provision",
+    "answers": ["provides"],
+    "explain": "Chủ ngữ The charity số ít, hiện tại đơn nên thêm -s: provides (cung cấp)."
+  },
+  {
+    "id": "wff-verb-36",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 3,
+    "prompt": "Pollution can ___ many kinds of animals.",
+    "cue": "danger",
+    "answers": ["endanger"],
+    "explain": "Sau can cần động từ: endanger (gây nguy hiểm). Tiền tố en- tạo động từ."
+  },
+  {
+    "id": "wff-verb-37",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 1,
+    "prompt": "The train will ___ in Hue at 6 a.m.",
+    "cue": "arrival",
+    "answers": ["arrive"],
+    "explain": "Sau will cần động từ nguyên mẫu: arrive (đến). Arrival là danh từ."
+  },
+  {
+    "id": "wff-verb-38",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "You must ___ well in class.",
+    "cue": "behaviour",
+    "answers": ["behave"],
+    "explain": "Sau must cần động từ nguyên mẫu: behave (cư xử)."
+  },
+  {
+    "id": "wff-verb-39",
+    "exercise": "word-form-fill",
+    "format": "fill",
+    "topic": "verb",
+    "level": 2,
+    "prompt": "Can you help me ___ this maths problem?",
+    "cue": "solution",
+    "answers": ["solve"],
+    "explain": "Help + người + động từ nguyên mẫu: help me solve (giải)."
   }
 ]

@@ -14,14 +14,17 @@ export function shuffled(arr, rng = Math.random) {
 }
 
 // Chọn count câu từ pool, chia đều giữa các chủ đề. shuffle = false thì giữ thứ tự trong ngân hàng.
-export function pickQuestions(pool, { count, shuffle }, rng = Math.random) {
+// seen (qid → thời điểm gặp gần nhất): ưu tiên câu chưa làm bao giờ, rồi đến câu đã lâu không gặp.
+export function pickQuestions(pool, { count, shuffle }, rng = Math.random, seen = new Map()) {
   const order = new Map(pool.map((q, i) => [q.id, i]));
   const groups = new Map();
   for (const q of pool) {
     if (!groups.has(q.topic)) groups.set(q.topic, []);
     groups.get(q.topic).push(q);
   }
-  const lists = [...groups.values()].map((g) => shuffled(g, rng));
+  const age = (q) => seen.get(q.id) ?? -Infinity;
+  // Xáo trước rồi sắp xếp ổn định, để các câu cùng mức "cũ" vẫn ra ngẫu nhiên.
+  const lists = [...groups.values()].map((g) => shuffled(g, rng).sort((a, b) => age(a) - age(b)));
   const picked = [];
   const n = Math.min(count || pool.length, pool.length);
   for (let round = 0; picked.length < n; round++) {
