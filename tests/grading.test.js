@@ -73,6 +73,18 @@ describe("chấm theo từng format", () => {
       expect(typeof f.givenText).toBe("function");
     }
   });
+  it("phát âm: chấm theo vị trí, hiện đáp án không còn ký hiệu gạch chân", () => {
+    const pron = { format: "pron", prompt: "Chọn từ có phần gạch chân phát âm khác.", options: ["watch[[es]]", "box[[es]]", "book[[s]]", "dish[[es]]"], answer: 2 };
+    expect(gradeQuestion(pron, 2)).toBe(true);
+    expect(gradeQuestion(pron, 0)).toBe(false);
+    expect(formats.pron.answerText(pron)).toBe("C. books");
+    expect(formats.pron.givenText(pron, 0)).toBe("A. watches");
+  });
+  it("trắc nghiệm không có chỗ trống vẫn hiện được câu đã giải", () => {
+    const q = { format: "mc", prompt: "\"donate\" nghĩa là gì?", options: ["quyên góp", "tái chế", "tự hào", "kỹ năng"], answer: 0 };
+    expect(formats.mc.solvedHtml(q)).toContain("<b>quyên góp</b>");
+    expect(formats.mc.solvedHtml(q)).toContain("donate");
+  });
   it("format lạ thì báo lỗi rõ ràng", () => {
     expect(() => gradeQuestion({ format: "zzz" }, 1)).toThrow(/zzz/);
   });

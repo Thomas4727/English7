@@ -15,12 +15,13 @@ export function validateQuestion(q, catalog) {
   need(LEVELS.includes(q.level), "level phải là 1, 2 hoặc 3");
   need(typeof q.prompt === "string" && q.prompt.trim(), "thiếu prompt");
   need(typeof q.explain === "string" && q.explain.trim(), "thiếu explain");
-  if (q.format === "mc") {
-    need(Array.isArray(q.options) && q.options.length === 4, "mc cần đúng 4 options");
-    need(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4, "mc cần answer từ 0 đến 3");
-    need(q.prompt.includes("___"), "mc cần chỗ trống ___ trong prompt");
+  if (q.format === "mc" || q.format === "pron") {
+    need(Array.isArray(q.options) && q.options.length === 4, `${q.format} cần đúng 4 options`);
+    need(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4, `${q.format} cần answer từ 0 đến 3`);
+    need(typeof q.prompt === "string" && q.prompt.split("___").length <= 2, "tối đa một chỗ trống ___");
     if (Array.isArray(q.options)) {
-      need(new Set(q.options.map((o) => o.toLowerCase())).size === q.options.length, "options bị trùng");
+      const plain = q.options.map((o) => String(o).replace(/\[\[|\]\]/g, "").toLowerCase());
+      need(new Set(plain).size === q.options.length, "options bị trùng");
     }
   }
   if (q.format === "fill") {

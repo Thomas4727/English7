@@ -4,8 +4,9 @@
 import mc from "./mc.js";
 import fill from "./fill.js";
 import error from "./error.js";
+import pron from "./pron.js";
 
-export const formats = { mc, fill, error };
+export const formats = { mc, fill, error, pron };
 
 export function formatOf(q) {
   const f = formats[q.format];

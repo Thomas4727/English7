@@ -51,3 +51,15 @@ Router dùng hash (`#/stats`, `#/history/<id>`) để chạy được trên GitH
 3. Formats `mc`, `fill`, `error`; các view; CSS lấy từ bản gốc.
 4. Ngân hàng câu hỏi (285 câu lúc đầu, 571 câu từ 2026-11-26) + test kiểm tra dữ liệu.
 5. Workflow GitHub Pages, README; build và thử trên khung điện thoại.
+
+## Mở rộng 2026-11-27: ngữ pháp khác, từ vựng, phát âm
+Người dùng chốt: chia theo dạng bài, **không** chia theo unit, không có tab Học, không thi thử; vẫn là luyện tập,
+đáp án hiện ngay sau mỗi câu. Được dùng câu ngoài file kiến thức nếu phù hợp lứa tuổi.
+- Ba dạng bài mới trong catalog: `grammar-points` (10 chủ đề, 22 câu mỗi chủ đề), `vocab` (chọn nghĩa, chọn từ),
+  `pronunciation` (-s/-es, -ed, /ə/, trọng âm câu). Ba nhóm mới cùng tên.
+- Ngưỡng số câu tối thiểu khai báo theo dạng bài (`minPerFilter`, mặc định 30, ba dạng bài mới là 20).
+- Format mới `pron`: như trắc nghiệm, phần cần so sánh trong `[[...]]` được gạch chân. `mc` và `pron` dùng chung
+  `choiceFormat()` trong `src/formats/mc.js`. Câu trắc nghiệm được phép không có chỗ trống.
+- `vocab.json` sinh từ `docs/kien-thuc-tieng-anh-7.md` bằng `npm run gen:vocab`. Id theo từ (`voc-<từ>-m`, `voc-<từ>-w`).
+  Đáp án nhiễu ưu tiên cùng unit, loại từ trùng chữ, trùng âm tiết nghĩa hoặc nằm trong danh sách đồng nghĩa.
+- Không đổi khoá localStorage và không đổi id câu cũ, nên không cần bước chuyển đổi dữ liệu.

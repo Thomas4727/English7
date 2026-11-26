@@ -5,7 +5,8 @@ import { validateQuestion } from "../src/core/bank.js";
 import { gradeQuestion } from "../src/formats/index.js";
 
 const { catalog, questions } = bank;
-const MIN_PER_FILTER = 30;
+// Ngưỡng mặc định; dạng bài có thể khai báo minPerFilter riêng trong catalog.json.
+const DEFAULT_MIN = 30;
 
 function countBy(list, key) {
   const m = {};
@@ -33,12 +34,13 @@ describe("ngân hàng câu hỏi", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it(`mỗi lựa chọn lọc của mỗi dạng bài có ít nhất ${MIN_PER_FILTER} câu`, () => {
+  it("mỗi lựa chọn lọc của mỗi dạng bài có đủ số câu tối thiểu", () => {
     const short = [];
     for (const ex of catalog.exercises) {
       const opts = bank.filterOptions(ex.id);
       expect(opts.length, ex.id).toBeGreaterThan(0);
-      for (const o of opts) if (o.count < MIN_PER_FILTER) short.push(`${ex.id}/${o.id}: ${o.count}`);
+      const min = ex.minPerFilter ?? DEFAULT_MIN;
+      for (const o of opts) if (o.count < min) short.push(`${ex.id}/${o.id}: ${o.count} < ${min}`);
     }
     expect(short).toEqual([]);
   });
@@ -47,7 +49,7 @@ describe("ngân hàng câu hỏi", () => {
     const bad = [];
     for (const ex of catalog.exercises) {
       for (const o of bank.filterOptions(ex.id)) {
-        const choice = bank.pool(ex.id, [o.id]).filter((q) => q.format === "mc" || q.format === "error");
+        const choice = bank.pool(ex.id, [o.id]).filter((q) => ["mc", "error", "pron"].includes(q.format));
         if (choice.length < 4) continue;
         const c = countBy(choice, (q) => q.answer);
         const counts = [0, 1, 2, 3].map((i) => c[i] || 0);
@@ -64,8 +66,8 @@ describe("ngân hàng câu hỏi", () => {
     }
   });
 
-  it("mỗi câu chỉ có một chỗ trống", () => {
-    for (const q of questions.filter((q) => q.format !== "error")) {
+  it("câu điền có đúng một chỗ trống", () => {
+    for (const q of questions.filter((q) => q.format === "fill")) {
       expect(q.prompt.split("___").length - 1, q.id).toBe(1);
     }
   });

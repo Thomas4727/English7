@@ -8,7 +8,8 @@
     "build": "vitest run && vite build",
     "preview": "vite preview --host",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "gen:vocab": "node scripts/gen-vocab.mjs"
   },
   "devDependencies": {
     "vite": "^6.3.5",

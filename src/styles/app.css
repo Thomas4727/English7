@@ -274,3 +274,6 @@ h2.sec, h3 { margin: 0; font-family: var(--font-display); font-size: 20px; line-
 @media (prefers-reduced-motion: reduce) {
   .bar > i, .switch input, .switch input::after { transition: none; }
 }
+
+/* Phát âm: phần cần so sánh trong từ */
+.pronPart { text-decoration-thickness: 2px; text-underline-offset: 4px; font-weight: 700; }
