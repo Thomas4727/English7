@@ -154,8 +154,8 @@ và mọi đáp án trong file đều được bộ chấm chấp nhận. Nếu 
 
 ## 3. Web đang chạy ở đâu và cách cập nhật
 
-- Link cho học sinh: **https://tonthatbaothinh2-hash.github.io/English-practice/**
-- Code: **https://github.com/tonthatbaothinh2-hash/English-practice** (nhánh `main`)
+- Link cho học sinh: **https://thomas4727.github.io/English7/**
+- Code: **https://github.com/Thomas4727/English7** (nhánh `main`)
 
 Mỗi lần đẩy code lên nhánh `main`, workflow `.github/workflows/deploy.yml` tự chạy test, build và đưa web lên
 GitHub Pages (khoảng 1–2 phút). Nếu test hỏng, web không bị cập nhật và giữ bản cũ; xem lỗi ở tab **Actions** của repo.
